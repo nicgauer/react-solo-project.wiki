@@ -34,11 +34,11 @@
 * Download Song  
 > GET /api/:artistURL/:albumName/:songName/download
 * Upload Song  
-> GET /api/new-song
-> POST /api/new-song
+> GET /api/new-song  
+> POST /api/new-song  
 * Edit Song  
-> GET /api/:artistURL/:albumName/:songName/edit
-> POST /api/:artistURL/:albumName/:songName/edit
+> GET /api/:artistURL/:albumName/:songName/edit  
+> POST /api/:artistURL/:albumName/:songName/edit  
 
 # Follows
 * Get Follows
