@@ -1,0 +1,1 @@
+![Database schema](https://github.com/nicgauer/react-solo-project/blob/cff88133b01d302fc7e64ed87a21eaeb2346e620/soundcampifyschema%20(1).png)
