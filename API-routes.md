@@ -11,11 +11,11 @@
 * Get Artist page  
 >GET /api/:artistURL
   * Create Artist
-> GET /api/new-artist
-> POST /api/new-artist
+> GET /api/new-artist  
+> POST /api/new-artist  
   * Edit Artist page
-> GET /api/:artistURL/edit
-> POST /api/:artistURL/edit
+> GET /api/:artistURL/edit  
+> POST /api/:artistURL/edit  
 
 # Albums
 * Get Albums page
